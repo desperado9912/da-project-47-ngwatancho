@@ -1,0 +1,30 @@
+.vscode/
+.idea/
+.DS.Store
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+#Virtual environment
+.venv
+venv/
+.env/
+*.env
+*.env.example
+
+#jupyter
+.ipynb_checkpoints/
+
+#model files
+models/*.joblib
+models/*.pkl
+
+#python test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+#temp files
+*.log
+*.tmp
